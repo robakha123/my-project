@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+asyncpg # for PostgreSQL async (optional)
+psycopg2-binary # postgres driver (sync)
+mysqlclient # for MySQL (sync) or use aiomysql for async
+python-dotenv
+alembic
+pydantic
